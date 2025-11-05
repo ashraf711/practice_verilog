@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Tue Nov  4 20:50:53 2025
+[*]
+[dumpfile] "/home/urja/Desktop/verilog/wave.vcd"
+[dumpfile_mtime] "Tue Nov  4 20:40:53 2025"
+[dumpfile_size] 1816
+[savefile] "/home/urja/Desktop/verilog/view.gtkw"
+[timestart] 0
+[size] 3840 2021
+[pos] -2883 -9
+*-13.572705 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 273
+[signals_width] 231
+[sst_expanded] 1
+[sst_vpaned_height] 631
+@28
+tb_circular_barrel.a[7:0]
+tb_circular_barrel.c[7:0]
+tb_circular_barrel.en
+@29
+tb_circular_barrel.s[2:0]
+[pattern_trace] 1
+[pattern_trace] 0

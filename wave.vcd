@@ -1,0 +1,171 @@
+$date
+	Tue Nov  4 15:04:11 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_circular_barrel $end
+$var wire 8 ! c [7:0] $end
+$var reg 8 " a [7:0] $end
+$var reg 1 # en $end
+$var reg 3 $ s [2:0] $end
+$var integer 32 % fail_cnt [31:0] $end
+$var integer 32 & pass_cnt [31:0] $end
+$scope function rot_right $end
+$var reg 3 ' k [2:0] $end
+$var reg 8 ( x [7:0] $end
+$upscope $end
+$scope module dut $end
+$var wire 8 ) a [7:0] $end
+$var wire 1 # en $end
+$var wire 3 * s [2:0] $end
+$var reg 8 + c [7:0] $end
+$upscope $end
+$scope task run_case $end
+$var reg 8 , a_in [7:0] $end
+$var reg 1 - en_in $end
+$var reg 8 . exp [7:0] $end
+$var reg 3 / s_in [2:0] $end
+$var integer 32 0 id [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1 0
+b0 /
+bx .
+0-
+b10100101 ,
+b10100101 +
+b0 *
+b10100101 )
+bx (
+bx '
+b0 &
+b0 %
+b0 $
+0#
+b10100101 "
+b10100101 !
+$end
+#5000
+b1 &
+b10100101 .
+b10100101 (
+b0 '
+#20000
+b11010010 !
+b11010010 +
+b1 $
+b1 *
+b1 /
+b10 0
+#25000
+b10 &
+b11010010 .
+b1 '
+#40000
+b10110100 !
+b10110100 +
+b11 $
+b11 *
+b11 /
+b11 0
+#45000
+b11 &
+b10110100 .
+b11 '
+#60000
+b111100 !
+b111100 +
+b10 $
+b10 *
+b11110000 "
+b11110000 )
+b10 /
+b11110000 ,
+b100 0
+#65000
+b100 &
+b111100 .
+b11110000 (
+b10 '
+#80000
+b1100110 !
+b1100110 +
+b101 $
+b101 *
+b11001100 "
+b11001100 )
+b101 /
+b11001100 ,
+b101 0
+#85000
+b101 &
+b1100110 .
+b11001100 (
+b101 '
+#100000
+bz !
+bz +
+1#
+1-
+b110 0
+#105000
+b110 &
+#120000
+b10000111 !
+b10000111 +
+0#
+b1 $
+b1 *
+b1111 "
+b1111 )
+0-
+b1 /
+b1111 ,
+b111 0
+#125000
+b111 &
+b10000111 .
+b1111 (
+b1 '
+#140000
+b11110 !
+b11110 +
+b111 $
+b111 *
+b111 /
+b1000 0
+#145000
+b1000 &
+b11110 .
+b111 '
+#160000
+b1010101 !
+b1010101 +
+b0 $
+b0 *
+b1010101 "
+b1010101 )
+b0 /
+b1010101 ,
+b1001 0
+#165000
+b1001 &
+b1010101 .
+b1010101 (
+b0 '
+#180000
+b100 $
+b100 *
+b100 /
+b1010 0
+#185000
+b1010 &
+b100 '
+#200000
